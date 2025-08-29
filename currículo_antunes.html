@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Currículo - Isaque Antunes</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <style>
+    /* ================== RESET ================== */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    body {
+      background: #f3f3f3;
+      color: #333;
+      line-height: 1.6;
+    }
+
+    /* ================== HEADER ================== */
+    .header {
+      background: #1a70bc;
+      color: #fff;
+      padding: 50px 20px;
+      text-align: center;
+    }
+
+    .header h1 {
+      font-size: 32px;
+      margin-bottom: 8px;
+    }
+
+    .header p {
+      font-size: 18px;
+    }
+
+    /* ================== PERFIL ================== */
+    .profile {
+      display: flex;
+      max-width: 1000px;
+      margin: -60px auto 40px;
+      background: #fff;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+      border-radius: 6px;
+      overflow: hidden;
+    }
+
+    .profile img {
+      width: 35%;
+      object-fit: cover;
+    }
+
+    .profile-info {
+      padding: 30px;
+      flex: 1;
+    }
+
+    .profile-info h2 {
+      font-size: 20px;
+      color: #1a70bc;
+      margin-bottom: 10px;
+    }
+
+    .profile-info h3 {
+      font-size: 24px;
+      margin-bottom: 15px;
+    }
+
+    .profile-info p {
+      margin: 6px 0;
+      color: #555;
+    }
+
+    .profile-info p span {
+      font-weight: bold;
+      color: #000;
+    }
+
+    /* Redes sociais */
+    .profile-info .social {
+      margin-top: 20px;
+    }
+
+    .profile-info .social a {
+      margin-right: 12px;
+      font-size: 20px;
+      color: #1a70bc;
+      text-decoration: none;
+      transition: 0.3s;
+    }
+
+    .profile-info .social a:hover {
+      color: #333;
+    }
+
+    /* ================== SECTIONS ================== */
+    section {
+      max-width: 1000px;
+      margin: 40px auto;
+      background: #fff;
+      padding: 35px;
+      border-radius: 6px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    }
+
+    section h2 {
+      color: #1a70bc;
+      margin-bottom: 20px;
+      font-size: 24px;
+      border-bottom: 2px solid #1a70bc;
+      display: inline-block;
+      padding-bottom: 4px;
+    }
+
+    /* ================== SOBRE MIM ================== */
+    .about p {
+      color: #555;
+      margin-bottom: 12px;
+    }
+
+    /* ================== SKILLS ================== */
+    .skill {
+      margin-bottom: 18px;
+    }
+
+    .skill-title {
+      display: flex;
+      justify-content: space-between;
+      margin-bottom: 6px;
+      font-weight: 500;
+    }
+
+    .progress {
+      width: 100%;
+      height: 10px;
+      background: #ddd;
+      border-radius: 4px;
+      overflow: hidden;
+    }
+
+    .progress-bar {
+      height: 100%;
+      background: #1a70bc;
+    }
+
+    /* ================== EDUCAÇÃO ================== */
+    .timeline {
+      position: relative;
+      padding-left: 40px;
+    }
+
+    .timeline::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 18px;
+      width: 4px;
+      height: 100%;
+      background: #1a70bc;
+    }
+
+    .edu-item {
+      position: relative;
+      background: #fff;
+      border: 1px solid #eee;
+      padding: 18px;
+      margin-bottom: 20px;
+      border-left: 6px solid #1a70bc;
+      border-radius: 6px;
+    }
+
+    .edu-item h3 {
+      color: #1a70bc;
+      margin-bottom: 6px;
+    }
+
+    .edu-item p {
+      margin: 4px 0;
+    }
+
+    .edu-item .year {
+      font-weight: bold;
+      color: #555;
+    }
+
+    /* ================== EXPERIÊNCIA ================== */
+    .exp-item {
+      margin-bottom: 20px;
+    }
+
+    .exp-item h3 {
+      color: #1a70bc;
+      margin-bottom: 6px;
+    }
+
+    .exp-item p {
+      margin: 4px 0;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- HEADER -->
+  <div class="header">
+  </div>
+
+  <!-- PERFIL -->
+  <div class="profile">
+    <img src="https://i.pinimg.com/736x/fd/4b/d2/fd4bd2e7fa3097bb6fa2499f4b7d71a4.jpg" alt="Foto de perfil">
+    <div class="profile-info">
+      <h2>Bem-vindo</h2>
+      <h3>Eu sou Isaque Antunes</h3>
+      <p>Desenvolvedor web full stack</p>
+      <p><span>Idade:</span> 16 anos</p>
+      <p><span>Localização:</span> Brasil</p>
+      <p><span>Email:</span> contato@email.com</p>
+      <p><span>Telefone:</span> +55 (00) 00000-0000</p>
+      <p><span>Website:</span> seuportifolio.com</p>
+      
+      <div class="social">
+        <a href="https://www.facebook.com/seuusuario" target="_blank"><i class="fab fa-facebook-f"></i></a>
+        <a href="https://www.linkedin.com/in/seulinkedin" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+        <a href="https://www.behance.net/seubehance" target="_blank"><i class="fab fa-behance"></i></a>
+      </div>
+    </div>
+  </div>
+
+  <!-- SOBRE MIM -->
+  <section class="about">
+    <h2>Sobre Mim</h2>
+    <p>Sou um jovem desenvolvedor com paixão por tecnologia e programação. Tenho foco em criar soluções criativas e funcionais, aplicando boas práticas de desenvolvimento e design. 
+    Atualmente estudo Desenvolvimento de Sistemas e busco me aperfeiçoar em áreas como segurança da informação e interfaces modernas.</p>
+  </section>
+
+  <!-- HABILIDADES -->
+  <section class="skills">
+    <h2>Habilidades</h2>
+    <p>Tenho experiência no desenvolvimento de sites responsivos, interfaces intuitivas e consultoria em soluções digitais. Meu foco está em entregar qualidade, performance e segurança.</p>
+
+    <div class="skill">
+      <div class="skill-title"><span>Desenvolvimento Web</span><span>90%</span></div>
+      <div class="progress"><div class="progress-bar" style="width:90%"></div></div>
+    </div>
+
+    <div class="skill">
+      <div class="skill-title"><span>Design UI/UX</span><span>80%</span></div>
+      <div class="progress"><div class="progress-bar" style="width:80%"></div></div>
+    </div>
+
+    <div class="skill">
+      <div class="skill-title"><span>Consultoria Digital</span><span>75%</span></div>
+      <div class="progress"><div class="progress-bar" style="width:75%"></div></div>
+    </div>
+
+    <div class="skill">
+      <div class="skill-title"><span>Segurança de Dados</span><span>85%</span></div>
+      <div class="progress"><div class="progress-bar" style="width:85%"></div></div>
+    </div>
+  </section>
+
+  <!-- EDUCAÇÃO -->
+  <section class="education">
+    <h2>Educação</h2>
+    <div class="timeline">
+      <div class="edu-item">
+        <h3>Ensino Médio Técnico em Desenvolvimento de Sistemas</h3>
+        <p>Instituto de Ensino</p>
+        <p class="year">2023 - 2025</p>
+      </div>
+
+      <div class="edu-item">
+        <h3>Curso de UI/UX Design</h3>
+        <p>Plataforma Online</p>
+        <p class="year">2024</p>
+      </div>
+
+      <div class="edu-item">
+        <h3>Workshop de Segurança da Informação</h3>
+        <p>Instituição Especializada</p>
+        <p class="year">2024</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPERIÊNCIA PROFISSIONAL -->
+  <section class="experience">
+    <h2>Experiência Profissional</h2>
+    <div class="exp-item">
+      <h3>Freelancer - Desenvolvedor Web</h3>
+      <p><strong>Período:</strong> 2024 - Atual</p>
+      <p>Criação de sites institucionais e landing pages, aplicando boas práticas de SEO e design responsivo.</p>
+    </div>
+
+    <div class="exp-item">
+      <h3>Projeto Pessoal - Aplicação Full Stack</h3>
+      <p><strong>Período:</strong> 2023 - 2024</p>
+      <p>Desenvolvimento de uma aplicação web completa para gestão de tarefas, utilizando HTML, CSS, JavaScript e banco de dados.</p>
+    </div>
+  </section>
+
+</body>
+</html>
